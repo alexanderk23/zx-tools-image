@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.4
 
-FROM ubuntu:24.04 as base
+FROM ubuntu:26.04 as base
 
 LABEL maintainer="ZX Spectrum Developer"
 LABEL description="Docker image for building ZX Spectrum software"
@@ -98,7 +98,7 @@ RUN mkdir -p build && \
 
 
 # Final stage - collect all built binaries
-FROM ubuntu:24.04
+FROM ubuntu:26.04
 
 # Avoid interactive prompts during package installation
 ENV DEBIAN_FRONTEND=noninteractive
